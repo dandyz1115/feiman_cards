@@ -1,0 +1,57 @@
+# Miscellaneous
+*.log
+*.tmp
+*.swp
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/io.flutter.embedding.android.FlutterActivity.png
+
+# Android
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/caches/
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/**/GeneratedPluginRegistrant.kt
+
+# iOS
+**/ios/**/Podfile.lock
+**/ios/**/Pods/
+**/ios/**/xcuserdata/
+**/ios/**/DerivedData/
+**/ios/**/GeneratedPluginRegistrant.h
+**/ios/**/GeneratedPluginRegistrant.m
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Debug.xcconfig
+**/ios/Flutter/Release.xcconfig
+**/ios/Flutter/.last_build_id
+
+# Storage
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Coverage
+coverage/
+
+# Supabase (if using local development)
+# supabase/.branches/
+# supabase/.temp/
